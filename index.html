@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Join Price Dashboard</title>
+    <meta
+      name="description"
+      content="Static dashboard for tracking join prices, billing options, verification status, and notes across subscription sites."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/assets/styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">Admin-ready subscription tracker</p>
+          <h1>Join price dashboard for site-by-site membership options.</h1>
+          <p class="hero-text">
+            Track pricing, billing terms, payment methods, notes, and verification status in one place.
+            This version is static, so the admin panel saves to your browser with JSON import/export.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#sites">View dashboard</a>
+            <a class="button button-secondary" href="#admin">Open admin</a>
+          </div>
+        </div>
+
+        <section class="summary-grid" aria-label="Summary">
+          <article class="summary-card">
+            <span class="summary-label">Tracked sites</span>
+            <strong id="summary-site-count">0</strong>
+          </article>
+          <article class="summary-card">
+            <span class="summary-label">Verified</span>
+            <strong id="summary-verified-count">0</strong>
+          </article>
+          <article class="summary-card">
+            <span class="summary-label">Needs review</span>
+            <strong id="summary-review-count">0</strong>
+          </article>
+          <article class="summary-card">
+            <span class="summary-label">Storage</span>
+            <strong>Browser local</strong>
+          </article>
+        </section>
+      </header>
+
+      <main class="layout">
+        <section class="panel" id="sites">
+          <div class="panel-head">
+            <div>
+              <p class="section-label">Dashboard</p>
+              <h2>Site comparison</h2>
+            </div>
+            <label class="search-field">
+              <span class="sr-only">Search sites</span>
+              <input id="search-input" type="search" placeholder="Search by site, price, note, status, or payment method" />
+            </label>
+          </div>
+
+          <div class="table-wrap">
+            <table class="dashboard-table">
+              <thead>
+                <tr>
+                  <th>Site</th>
+                  <th>Status</th>
+                  <th>Primary join price</th>
+                  <th>Billing options</th>
+                  <th>Payment options</th>
+                  <th>Last checked</th>
+                  <th>Admin</th>
+                </tr>
+              </thead>
+              <tbody id="table-body"></tbody>
+            </table>
+          </div>
+
+          <div id="empty-state" class="empty-state" hidden>
+            No matching sites yet. Clear the search or add a new site from the admin panel.
+          </div>
+
+          <div id="site-cards" class="card-grid"></div>
+        </section>
+
+        <aside class="stack">
+          <section class="panel" id="admin">
+            <div class="panel-head">
+              <div>
+                <p class="section-label">Admin</p>
+                <h2>Add or update sites</h2>
+              </div>
+            </div>
+
+            <form id="site-form" class="admin-form">
+              <input id="site-id" type="hidden" />
+
+              <label>
+                <span>Site name</span>
+                <input id="site-name" type="text" placeholder="Nookies" required />
+              </label>
+
+              <label>
+                <span>Site URL</span>
+                <input id="site-url" type="url" placeholder="https://example.com" required />
+              </label>
+
+              <label>
+                <span>Status</span>
+                <select id="site-status">
+                  <option value="verified">Verified</option>
+                  <option value="inferred">Inferred</option>
+                  <option value="unverified">Unverified</option>
+                </select>
+              </label>
+
+              <label>
+                <span>Last checked</span>
+                <input id="site-last-checked" type="date" />
+              </label>
+
+              <label>
+                <span>Pricing plans</span>
+                <textarea
+                  id="site-pricing"
+                  rows="6"
+                  placeholder="One plan per line. Use: Label | Price | Billing | Renewal note&#10;Monthly | $29.95 | monthly | Renews monthly until canceled"
+                ></textarea>
+              </label>
+
+              <label>
+                <span>Payment methods</span>
+                <textarea
+                  id="site-payments"
+                  rows="4"
+                  placeholder="One method per line&#10;Credit card&#10;Crypto"
+                ></textarea>
+              </label>
+
+              <label>
+                <span>Join options / notes</span>
+                <textarea
+                  id="site-options"
+                  rows="5"
+                  placeholder="One item per line&#10;Network access included&#10;Trial offer available"
+                ></textarea>
+              </label>
+
+              <label>
+                <span>Source links</span>
+                <textarea
+                  id="site-sources"
+                  rows="5"
+                  placeholder="One source per line. Use: Label | URL&#10;Pricing page | https://example.com/pricing"
+                ></textarea>
+              </label>
+
+              <label>
+                <span>Admin note</span>
+                <textarea id="site-note" rows="4" placeholder="Anything important about this listing"></textarea>
+              </label>
+
+              <div class="form-actions">
+                <button class="button button-primary" type="submit">Save site</button>
+                <button class="button button-secondary" id="reset-form" type="button">Clear form</button>
+              </div>
+            </form>
+          </section>
+
+          <section class="panel">
+            <div class="panel-head">
+              <div>
+                <p class="section-label">Data tools</p>
+                <h2>Import and export</h2>
+              </div>
+            </div>
+
+            <div class="tool-grid">
+              <button class="button button-secondary" id="export-json" type="button">Export JSON</button>
+              <label class="button button-secondary file-button">
+                <span>Import JSON</span>
+                <input id="import-json" type="file" accept="application/json" />
+              </label>
+              <button class="button button-secondary" id="reset-seed" type="button">Reset to seeded list</button>
+            </div>
+
+            <p class="helper-text">
+              Tip: if you add a site here, it shows up in the dashboard immediately. Because this is a static page,
+              later changes are saved in this browser unless you export the JSON.
+            </p>
+          </section>
+
+          <section class="panel">
+            <div class="panel-head">
+              <div>
+                <p class="section-label">Seed notes</p>
+                <h2>What is already included</h2>
+              </div>
+            </div>
+
+            <ul class="info-list">
+              <li>Nookies and ShadySpa include pricing values pulled from current support or pricing pages surfaced in search results.</li>
+              <li>BreedMe includes feature and payment information, but exact pricing was not clearly published in the source I could verify.</li>
+              <li>GilfAF and MilfAf are included with placeholder review states because I could not verify exact live checkout pricing from a reliable public source.</li>
+              <li>Familaylust was normalized to FamilyLust because the public domain I could verify is <code>familylust.com</code>.</li>
+            </ul>
+          </section>
+        </aside>
+      </main>
+    </div>
+
+    <template id="card-template">
+      <article class="site-card">
+        <div class="site-card-head">
+          <div>
+            <p class="site-domain"></p>
+            <h3 class="site-name"></h3>
+          </div>
+          <span class="status-pill"></span>
+        </div>
+
+        <div class="meta-strip">
+          <div>
+            <span class="meta-label">Primary join price</span>
+            <strong class="primary-price"></strong>
+          </div>
+          <div>
+            <span class="meta-label">Last checked</span>
+            <strong class="last-checked"></strong>
+          </div>
+        </div>
+
+        <div class="detail-block">
+          <h4>Billing options</h4>
+          <ul class="pricing-list"></ul>
+        </div>
+
+        <div class="detail-block">
+          <h4>Payment methods</h4>
+          <ul class="payment-list"></ul>
+        </div>
+
+        <div class="detail-block">
+          <h4>Join options and notes</h4>
+          <ul class="option-list"></ul>
+        </div>
+
+        <div class="detail-block">
+          <h4>Sources</h4>
+          <ul class="source-list"></ul>
+        </div>
+
+        <p class="note-box"></p>
+      </article>
+    </template>
+
+    <script src="/assets/site.js"></script>
+  </body>
+</html>

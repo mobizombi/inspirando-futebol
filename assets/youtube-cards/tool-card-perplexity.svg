@@ -1,0 +1,37 @@
+<svg width="1600" height="900" viewBox="0 0 1600 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="60" y1="40" x2="1540" y2="860" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#081A2E"/>
+      <stop offset="1" stop-color="#13314D"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="390" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#00D48A"/>
+      <stop offset="1" stop-color="#7AF4C4"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" rx="32" fill="url(#bg)"/>
+  <rect x="58" y="60" width="1484" height="780" rx="30" fill="#0B2035" stroke="#1A4567" stroke-width="2"/>
+  <text x="100" y="118" fill="#A8FFCE" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700">PRACTICAL AI 40+</text>
+  <rect x="100" y="144" width="192" height="56" rx="28" fill="#143453"/>
+  <text x="148" y="181" fill="#A8FFCE" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700">TOOL 03</text>
+  <text x="100" y="304" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="94" font-weight="900">PERPLEXITY</text>
+  <text x="100" y="370" fill="#D9E7F6" font-family="Arial, Helvetica, sans-serif" font-size="38" font-weight="500">Best for fast research, sourcing, market checks, and quick briefings</text>
+  <rect x="100" y="418" width="390" height="196" rx="28" fill="#102943" stroke="#1A4567" stroke-width="2"/>
+  <rect x="100" y="646" width="390" height="130" rx="28" fill="#102943" stroke="#1A4567" stroke-width="2"/>
+  <rect x="536" y="418" width="430" height="358" rx="28" fill="#102943" stroke="#1A4567" stroke-width="2"/>
+  <rect x="1012" y="418" width="430" height="358" rx="28" fill="#102943" stroke="#1A4567" stroke-width="2"/>
+  <text x="134" y="474" fill="#A8FFCE" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="800">BEST FOR</text>
+  <text x="134" y="522" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="32" font-weight="600">Competitor research, market</text>
+  <text x="134" y="564" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="32" font-weight="600">trends, sourced answers</text>
+  <text x="134" y="700" fill="#A8FFCE" font-family="Arial, Helvetica, sans-serif" font-size="32" font-weight="800">WORTH PAYING FOR?</text>
+  <rect x="134" y="720" width="226" height="42" rx="21" fill="url(#accent)"/>
+  <text x="205" y="750" fill="#06203A" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="900">MAYBE</text>
+  <text x="570" y="474" fill="#A8FFCE" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="800">MAIN BENEFIT</text>
+  <text x="570" y="528" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="32" font-weight="600">Gets you to useful information</text>
+  <text x="570" y="570" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="32" font-weight="600">faster than traditional search</text>
+  <text x="1046" y="474" fill="#A8FFCE" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="800">SIMPLE PROMPT</text>
+  <text x="1046" y="530" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="600">"What are the main AI trends for</text>
+  <text x="1046" y="566" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="600">small accounting firms in 2026?"</text>
+  <rect x="1046" y="646" width="282" height="46" rx="23" fill="#143453"/>
+  <text x="1092" y="677" fill="#EAF4FF" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700">Great for research</text>
+</svg>

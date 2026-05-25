@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>דוח ביתי | מעקב הוצאות והכנסות</title>
+    <meta
+      name="description"
+      content="דוח ביתי משותף למעקב הכנסות, הוצאות, חריגות תקציב והמלצות ייעול למשפחה."
+    />
+    <script src="https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/4.3.136/pdf.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/tesseract.js@5/dist/tesseract.min.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700;800&family=IBM+Plex+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./assets/styles.css" />
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script src="./assets/app.js" defer></script>
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="hero">
+        <div class="hero-copy">
+          <div class="eyebrow">דוח משפחתי משותף</div>
+          <h1>תמונת מצב כספית ברורה לשניכם, במקום אחד.</h1>
+          <p class="hero-text">
+            הדוח בנוי כך שנוכל להזין אליו בהמשך פירוטי אשראי, קבלות ותנועות בנק, והמערכת
+            תציג חלוקה מסודרת לקטגוריות, חריגות תקציב, הוצאות לא מזוהות והמלצות לייעול.
+          </p>
+
+          <div class="hero-pills">
+            <span>עברית מלאה + RTL</span>
+            <span>בנוי לשיתוף זוגי</span>
+            <span>כולל תובנות והתרעות</span>
+          </div>
+        </div>
+
+        <aside class="hero-panel">
+          <div class="panel-label">סטטוס החודש</div>
+          <div class="panel-value" id="month-label">אפריל 2026</div>
+          <div class="panel-grid">
+            <div>
+              <span>יתרה חודשית</span>
+              <strong id="net-balance">-</strong>
+            </div>
+            <div>
+              <span>שיעור חיסכון</span>
+              <strong id="savings-rate">-</strong>
+            </div>
+          </div>
+          <div class="panel-progress">
+            <div class="panel-progress-bar" id="budget-progress-bar"></div>
+          </div>
+          <p class="panel-footnote" id="budget-footnote">
+            חישוב אוטומטי לפי תקציב מול ביצוע.
+          </p>
+        </aside>
+      </header>
+
+      <main class="layout">
+        <section class="card upload-card">
+          <div class="card-head">
+            <div>
+              <p class="section-kicker">העלאת נתונים</p>
+              <h2>כאן מעלים את כל הקבצים</h2>
+            </div>
+            <span class="muted-chip">CSV / Excel / PDF / תמונות</span>
+          </div>
+          <p class="section-note">
+            אפשר לגרור לכאן פירוט אשראי, תנועות בנק, קבלות או קבצי אקסל. קבצי
+            <span class="mono">CSV</span> ו־<span class="mono">Excel</span> ייקלטו ישירות לטבלת
+            התנועות. קבצי <span class="mono">PDF</span> ותמונות יסומנו לעיבוד והצלבה בשלב הבא.
+          </p>
+
+          <div class="upload-grid">
+            <label class="dropzone" id="dropzone">
+              <input
+                id="file-input"
+                type="file"
+                multiple
+                accept=".csv,.xlsx,.xls,.pdf,image/*"
+                hidden
+              />
+              <div class="dropzone-icon">+</div>
+              <strong>גרור קבצים לכאן או לחץ לבחירה</strong>
+              <span>מומלץ: קובץ אחד לכל מקור, אבל אפשר גם כמה יחד.</span>
+            </label>
+
+            <article class="upload-side-panel">
+              <h3>מבנה מומלץ לקובץ תנועות</h3>
+              <p>
+                אם יש לך קובץ מסודר, כדאי שיהיו בו עמודות כמו:
+                <span class="mono">date</span>,
+                <span class="mono">description</span>,
+                <span class="mono">amount</span>,
+                <span class="mono">account</span>,
+                <span class="mono">category</span>.
+              </p>
+              <p id="upload-status" class="upload-status">
+                עדיין לא הועלו קבצים. הנתונים המוצגים כרגע הם דוגמה בלבד.
+              </p>
+            </article>
+          </div>
+
+          <div class="file-list" id="file-list"></div>
+        </section>
+
+        <section class="overview">
+          <div class="section-heading">
+            <div>
+              <p class="section-kicker">סקירה מהירה</p>
+              <h2>איפה אנחנו עומדים עכשיו</h2>
+            </div>
+            <p class="section-note">
+              ברגע שתעלה אליי נתונים אמיתיים, אעדכן את הדוח לפי החודש והחשבונות בפועל.
+            </p>
+          </div>
+
+          <div class="summary-grid" id="summary-grid"></div>
+        </section>
+
+        <section class="split">
+          <article class="card">
+            <div class="card-head">
+              <div>
+                <p class="section-kicker">חלוקת תקציב</p>
+                <h3>קטגוריות מרכזיות</h3>
+              </div>
+              <span class="muted-chip">יעד מול בפועל</span>
+            </div>
+            <div class="category-list" id="category-list"></div>
+          </article>
+
+          <article class="card accent-card">
+            <div class="card-head">
+              <div>
+                <p class="section-kicker">תובנות</p>
+                <h3>איפה כדאי לעצור ולהסתכל</h3>
+              </div>
+            </div>
+            <div class="insight-list" id="insight-list"></div>
+          </article>
+        </section>
+
+        <section class="split">
+          <article class="card">
+            <div class="card-head">
+              <div>
+                <p class="section-kicker">תנועות אחרונות</p>
+                <h3>פירוט הוצאות והכנסות</h3>
+              </div>
+              <span class="muted-chip">לפי תאריך</span>
+            </div>
+
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th>תאריך</th>
+                    <th>תיאור</th>
+                    <th>חשבון</th>
+                    <th>קטגוריה</th>
+                    <th>סכום</th>
+                    <th>סטטוס</th>
+                  </tr>
+                </thead>
+                <tbody id="transaction-table"></tbody>
+              </table>
+            </div>
+          </article>
+
+          <article class="stack">
+            <article class="card">
+              <div class="card-head">
+                <div>
+                  <p class="section-kicker">מעקב מיוחד</p>
+                  <h3>הוצאות לא מובנות</h3>
+                </div>
+              </div>
+              <div class="flag-list" id="flag-list"></div>
+            </article>
+
+            <article class="card">
+              <div class="card-head">
+                <div>
+                  <p class="section-kicker">איך נעדכן</p>
+                  <h3>סדר עבודה מומלץ</h3>
+                </div>
+              </div>
+              <ol class="workflow-list">
+                <li>מעלים פירוט אשראי, קבלות ותנועות בנק באזור העלאה בראש הדף.</li>
+                <li>קובצי טבלאות נטענים ישר לדוח, וקבצי PDF או תמונות נכנסים לרשימת עיבוד.</li>
+                <li>אחר כך נוכל להוסיף מיון אוטומטי מלא, איחוד כפילויות והתאמת קטגוריות.</li>
+                <li>שניכם רואים תמונת מצב פשוטה: מה קבוע, מה חריג ומה דורש החלטה.</li>
+              </ol>
+            </article>
+          </article>
+        </section>
+
+        <section class="card final-card">
+          <div class="card-head">
+            <div>
+              <p class="section-kicker">קטגוריות ברירת מחדל</p>
+              <h3>כך אמיין את ההוצאות וההכנסות שלכם</h3>
+            </div>
+          </div>
+          <div class="taxonomy" id="taxonomy"></div>
+        </section>
+      </main>
+    </div>
+  </body>
+</html>

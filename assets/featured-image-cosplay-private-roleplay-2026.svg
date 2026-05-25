@@ -1,0 +1,93 @@
+<svg width="1200" height="628" viewBox="0 0 1200 628" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="89" y1="40" x2="1088" y2="583" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#09040F"/>
+      <stop offset="0.42" stop-color="#21091F"/>
+      <stop offset="1" stop-color="#12061B"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="167" y1="105" x2="970" y2="523" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0.03"/>
+    </linearGradient>
+    <linearGradient id="accentPink" x1="804" y1="137" x2="1004" y2="372" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FF3B93"/>
+      <stop offset="1" stop-color="#FF82C6"/>
+    </linearGradient>
+    <linearGradient id="accentRed" x1="754" y1="315" x2="1010" y2="534" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7A1338"/>
+      <stop offset="1" stop-color="#FF4A6E"/>
+    </linearGradient>
+    <filter id="blurGlow" x="-120" y="-120" width="1440" height="868" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="50"/>
+    </filter>
+    <filter id="softShadow" x="123" y="79" width="956" height="480" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="22" stdDeviation="28" flood-color="#000000" flood-opacity="0.24"/>
+    </filter>
+    <radialGradient id="spotlight" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(887 255) rotate(90) scale(190 170)">
+      <stop stop-color="#FF74B8" stop-opacity="0.58"/>
+      <stop offset="1" stop-color="#FF74B8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="628" fill="url(#bg)"/>
+
+  <g filter="url(#blurGlow)" opacity="0.8">
+    <circle cx="202" cy="94" r="118" fill="#FF3B93"/>
+    <circle cx="1007" cy="129" r="152" fill="#8A2BE2"/>
+    <circle cx="1020" cy="510" r="132" fill="#FF4A6E"/>
+  </g>
+
+  <path d="M0 511C164 462 284 465 414 512C547 560 650 576 804 541C951 507 1077 445 1200 469V628H0V511Z" fill="#FFFFFF" fill-opacity="0.04"/>
+
+  <g filter="url(#softShadow)">
+    <rect x="151" y="107" width="900" height="424" rx="34" fill="#FFFFFF" fill-opacity="0.08" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1.5"/>
+    <rect x="151" y="107" width="900" height="424" rx="34" fill="url(#panel)"/>
+  </g>
+
+  <rect x="191" y="145" width="208" height="38" rx="19" fill="#8A2BE2" fill-opacity="0.16" stroke="#C76AFF" stroke-opacity="0.4"/>
+  <circle cx="216" cy="164" r="8" fill="#FF4FA3"/>
+  <path d="M212.5 164H219.5" stroke="white" stroke-width="2" stroke-linecap="round"/>
+  <path d="M216 160.5V167.5" stroke="white" stroke-width="2" stroke-linecap="round"/>
+  <text x="234" y="169" fill="#F4E8FF" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" letter-spacing="1.6">TOPCOSPLAYSITES.COM</text>
+
+  <text x="191" y="252" fill="white" font-family="Arial, Helvetica, sans-serif" font-size="58" font-weight="800">
+    <tspan x="191" dy="0">Best Cosplay Cam Sites</tspan>
+    <tspan x="191" dy="68">for Private Roleplay</tspan>
+    <tspan x="191" dy="68">Shows in 2026</tspan>
+  </text>
+
+  <text x="194" y="484" fill="#E4D4EC" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="500">
+    Compare seductive vibes, private-show chemistry, and
+  </text>
+  <text x="194" y="516" fill="#E4D4EC" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="500">
+    the top platforms for adult cosplay sessions.
+  </text>
+
+  <g>
+    <rect x="722" y="150" width="286" height="320" rx="30" fill="#090811" fill-opacity="0.44" stroke="#FFFFFF" stroke-opacity="0.12"/>
+    <ellipse cx="870" cy="255" rx="118" ry="150" fill="url(#spotlight)"/>
+    <path d="M832 197C846 178 891 169 914 192" stroke="#FFD5E7" stroke-width="8" stroke-linecap="round"/>
+    <path d="M814 237C826 214 848 199 870 199C892 199 915 214 926 237C934 253 934 281 928 303C919 338 897 362 870 362C843 362 821 338 812 303C806 281 806 253 814 237Z" fill="url(#accentPink)"/>
+    <ellipse cx="847" cy="243" rx="9" ry="13" fill="#1A0B1B"/>
+    <ellipse cx="893" cy="243" rx="9" ry="13" fill="#1A0B1B"/>
+    <path d="M838 286C849 296 860 301 870 301C880 301 891 296 902 286" stroke="#FFF1F7" stroke-width="6" stroke-linecap="round"/>
+    <path d="M830 321C842 303 858 294 870 294C882 294 899 303 910 321" stroke="#2B0819" stroke-width="12" stroke-linecap="round"/>
+    <path d="M781 391C794 347 822 319 850 319H890C918 319 946 347 959 391L969 424C973 438 963 452 948 452H792C777 452 767 438 771 424L781 391Z" fill="url(#accentRed)"/>
+    <path d="M821 345L850 369" stroke="#FFC5DA" stroke-width="7" stroke-linecap="round"/>
+    <path d="M919 345L890 369" stroke="#FFC5DA" stroke-width="7" stroke-linecap="round"/>
+    <path d="M847 377C857 384 863 388 870 388C877 388 883 384 893 377" stroke="#FFDDEA" stroke-width="6" stroke-linecap="round"/>
+    <path d="M829 412C844 396 856 390 870 390C884 390 897 396 911 412" stroke="#420B1F" stroke-width="9" stroke-linecap="round"/>
+    <circle cx="969" cy="198" r="22" fill="#FF4FA3" fill-opacity="0.16" stroke="#FF79BB"/>
+    <path d="M962 198H976" stroke="#FFD9EB" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M969 191V205" stroke="#FFD9EB" stroke-width="2.5" stroke-linecap="round"/>
+    <circle cx="783" cy="431" r="18" fill="#8A2BE2" fill-opacity="0.18" stroke="#B992FF"/>
+    <path d="M777 431H789" stroke="#EEE2FF" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M783 425V437" stroke="#EEE2FF" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+
+  <g>
+    <rect x="688" y="484" width="340" height="42" rx="21" fill="#FFFFFF" fill-opacity="0.07" stroke="#FFFFFF" stroke-opacity="0.12"/>
+    <circle cx="715" cy="505" r="8" fill="#FF4FA3"/>
+    <text x="734" y="511" fill="#FCEFFF" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700">Adult cosplay  •  private fantasy  •  premium vibe</text>
+  </g>
+</svg>

@@ -1,0 +1,45 @@
+<svg width="1280" height="720" viewBox="0 0 1280 720" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="64" y1="48" x2="1180" y2="690" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#081A2E"/>
+      <stop offset="1" stop-color="#122B48"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="840" y1="72" x2="1098" y2="330" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#00D48A"/>
+      <stop offset="1" stop-color="#A8FFCE"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="24" stdDeviation="24" flood-color="#04111E" flood-opacity="0.5"/>
+    </filter>
+  </defs>
+
+  <rect width="1280" height="720" rx="36" fill="url(#bg)"/>
+  <circle cx="1090" cy="146" r="180" fill="#0C3B5C" opacity="0.36"/>
+  <circle cx="158" cy="630" r="220" fill="#0C3B5C" opacity="0.28"/>
+  <rect x="760" y="78" width="436" height="270" rx="28" fill="#0D2238" stroke="#1E476A" stroke-width="2"/>
+  <rect x="790" y="112" width="374" height="34" rx="17" fill="#143150"/>
+  <rect x="790" y="170" width="280" height="18" rx="9" fill="#1A3E5F"/>
+  <rect x="790" y="205" width="344" height="18" rx="9" fill="#1A3E5F"/>
+  <rect x="790" y="240" width="318" height="18" rx="9" fill="#1A3E5F"/>
+  <rect x="790" y="282" width="182" height="36" rx="18" fill="url(#accent)"/>
+  <rect x="930" y="418" width="242" height="178" rx="24" fill="#0D2238" stroke="#1E476A" stroke-width="2"/>
+  <rect x="972" y="458" width="46" height="98" rx="12" fill="#00D48A"/>
+  <rect x="1031" y="434" width="46" height="122" rx="12" fill="#5CF1BE"/>
+  <rect x="1090" y="480" width="46" height="76" rx="12" fill="#C8FFE6"/>
+  <circle cx="871" cy="506" r="78" fill="#102A45" stroke="#1E476A" stroke-width="2"/>
+  <path d="M834 510C834 490.118 850.118 474 870 474H872C891.882 474 908 490.118 908 510C908 529.882 891.882 546 872 546H870C850.118 546 834 529.882 834 510Z" fill="#EAF4FF"/>
+  <path d="M846 505H896" stroke="#0E2640" stroke-width="10" stroke-linecap="round"/>
+  <path d="M846 528H885" stroke="#0E2640" stroke-width="10" stroke-linecap="round"/>
+
+  <g filter="url(#shadow)">
+    <rect x="72" y="86" width="640" height="548" rx="36" fill="#0B1D31" fill-opacity="0.72" stroke="#1A3E5F" stroke-width="2"/>
+  </g>
+
+  <text x="112" y="182" fill="#A8FFCE" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="700" letter-spacing="2">AI TOOLS FOR BUSINESS OWNERS</text>
+  <text x="110" y="302" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="92" font-weight="900">7 TOOLS</text>
+  <text x="110" y="398" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="92" font-weight="900">WORTH</text>
+  <text x="110" y="494" fill="#00D48A" font-family="Arial, Helvetica, sans-serif" font-size="92" font-weight="900">PAYING FOR</text>
+
+  <rect x="112" y="544" width="246" height="52" rx="26" fill="#173557"/>
+  <text x="156" y="579" fill="#EAF4FF" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700">Best for 40+</text>
+</svg>

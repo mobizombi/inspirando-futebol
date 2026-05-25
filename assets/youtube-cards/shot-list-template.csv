@@ -1,0 +1,13 @@
+section,start_time,end_time,visual_type,asset_or_search_term,on_screen_text
+Hook,00:00,00:18,stock,business owner working laptop,Too many tools. Too much hype.
+Intro,00:18,00:32,title_card,title-card-7-ai-tools.svg,7 AI Tools That Actually Help
+Leverage,00:32,00:52,stock,professional over 40 planning desk,Use AI where it gives leverage
+Tool 1,00:52,01:45,screen_recording,ChatGPT demo,1. ChatGPT
+Tool 2,01:45,02:30,screen_recording,Claude document demo,2. Claude
+Tool 3,02:30,03:15,screen_recording,Perplexity research demo,3. Perplexity
+Tool 4,03:15,04:00,screen_recording,Canva presentation demo,4. Canva AI
+Tool 5,04:00,04:45,screen_recording,Notion planning demo,5. Notion AI
+Tool 6,04:45,05:35,stock,online meeting laptop,6. Otter / Fireflies
+Tool 7,05:35,06:20,screen_recording,CapCut captions demo,7. CapCut
+Decision,06:20,07:35,graphic,tool-summary-card-template.svg,Choose based on your bottleneck
+CTA,07:35,08:40,end_card,end-card-next-video.svg,Watch this next

@@ -1,0 +1,27 @@
+<svg width="1280" height="720" viewBox="0 0 1280 720" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="80" y1="60" x2="1200" y2="680" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#081A2E"/>
+      <stop offset="1" stop-color="#153552"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="720" rx="32" fill="url(#bg)"/>
+  <circle cx="1130" cy="140" r="180" fill="#0D3D5D" opacity="0.32"/>
+  <rect x="72" y="92" width="654" height="536" rx="34" fill="#0B2035" stroke="#1A476A" stroke-width="2"/>
+  <text x="110" y="162" fill="#A8FFCE" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700">PRACTICAL AI 40+</text>
+  <text x="110" y="286" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="96" font-weight="900">BEST AI</text>
+  <text x="110" y="382" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="96" font-weight="900">TOOLS FOR</text>
+  <text x="110" y="478" fill="#00D48A" font-family="Arial, Helvetica, sans-serif" font-size="112" font-weight="900">40+</text>
+  <rect x="110" y="528" width="308" height="54" rx="27" fill="#143453"/>
+  <text x="144" y="564" fill="#EAF4FF" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700">Calm. Practical. Useful.</text>
+  <rect x="820" y="114" width="366" height="492" rx="30" fill="#0C2237" stroke="#1A476A" stroke-width="2"/>
+  <rect x="860" y="166" width="286" height="54" rx="18" fill="#143453"/>
+  <rect x="860" y="248" width="122" height="122" rx="22" fill="#102943"/>
+  <rect x="1002" y="248" width="144" height="26" rx="13" fill="#1A476A"/>
+  <rect x="1002" y="292" width="118" height="20" rx="10" fill="#1A476A"/>
+  <rect x="1002" y="326" width="134" height="20" rx="10" fill="#1A476A"/>
+  <rect x="860" y="404" width="122" height="122" rx="22" fill="#102943"/>
+  <rect x="1002" y="404" width="144" height="26" rx="13" fill="#1A476A"/>
+  <rect x="1002" y="448" width="118" height="20" rx="10" fill="#1A476A"/>
+  <rect x="1002" y="482" width="134" height="20" rx="10" fill="#1A476A"/>
+</svg>

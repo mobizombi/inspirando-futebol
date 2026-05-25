@@ -1,0 +1,7 @@
+<svg width="1920" height="240" viewBox="0 0 1920 240" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="80" y="48" width="720" height="144" rx="28" fill="#0B2035" fill-opacity="0.94" stroke="#1A476A" stroke-width="3"/>
+  <rect x="108" y="80" width="152" height="38" rx="19" fill="#143453"/>
+  <text x="144" y="107" fill="#A8FFCE" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700">TOOL 01</text>
+  <text x="108" y="164" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="52" font-weight="900">CHATGPT</text>
+  <text x="436" y="164" fill="#D9E7F6" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="500">Writing, summaries, ideas</text>
+</svg>
