@@ -1,265 +1,377 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Join Price Dashboard</title>
+    <meta name="google-site-verification" content="rCceGz4S-bPJMFokY6oNzZgpmLymx59WNOo5DoA_HPM" />
+    <title>Inspirando Futebol | Canais, Copa 2026 e Conteúdo Oficial</title>
     <meta
       name="description"
-      content="Static dashboard for tracking join prices, billing options, verification status, and notes across subscription sites."
+      content="Descubra canais oficiais e criadores de futebol em português e espanhol. Guias para Copa 2026, análises, documentários, resumos e transmissões legais."
     />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://inspirandofutebol.com/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://inspirandofutebol.com/" />
+    <meta property="og:title" content="Inspirando Futebol | O que assistir no futebol hoje" />
+    <meta
+      property="og:description"
+      content="Um guia vivo para encontrar canais oficiais, criadores, análises e cobertura da Copa 2026."
+    />
+    <meta property="og:site_name" content="Inspirando Futebol" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#0b241b" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800;900&family=Inter:wght@400;500;600;700;800&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="/assets/styles.css" />
+    <link rel="stylesheet" href="/assets/inspirando-futebol.css" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b241b'/%3E%3Cpath d='M16 38c7-14 18-20 32-18-7 14-18 20-32 18Z' fill='%23d6ff3f'/%3E%3Ccircle cx='31' cy='31' r='8' fill='none' stroke='white' stroke-width='3'/%3E%3C/svg%3E"
+    />
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-DX7BLRVMD5"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag("js", new Date());
+      gtag("config", "G-DX7BLRVMD5");
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": "Inspirando Futebol",
+        "url": "https://inspirandofutebol.com/",
+        "description": "Curadoria de canais oficiais e criadores de futebol em português e espanhol.",
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": "https://inspirandofutebol.com/?q={search_term_string}",
+          "query-input": "required name=search_term_string"
+        }
+      }
+    </script>
   </head>
   <body>
-    <div class="page-shell">
-      <header class="hero">
-        <div class="hero-copy">
-          <p class="eyebrow">Admin-ready subscription tracker</p>
-          <h1>Join price dashboard for site-by-site membership options.</h1>
+    <header class="site-header">
+      <a class="brand" href="/" aria-label="Inspirando Futebol">
+        <span class="brand-mark" aria-hidden="true">IF</span>
+        <span>
+          <strong>Inspirando Futebol</strong>
+          <small>conteúdo oficial e cultura da bola</small>
+        </span>
+      </a>
+
+      <nav class="top-nav" aria-label="Main">
+        <a href="#hoje">Today</a>
+        <a href="#canais">Channels</a>
+        <a href="#copa">Copa 2026</a>
+        <a href="#crescer">Growth</a>
+      </nav>
+
+      <div class="header-tools">
+        <div class="language-switch" aria-label="Language">
+          <button class="is-active" type="button" data-lang="pt">PT</button>
+          <button type="button" data-lang="en">EN</button>
+        </div>
+        <a class="header-action" href="#newsletter">Get the picks</a>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" id="hoje">
+        <div class="hero-media" aria-hidden="true">
+          <img
+            src="https://images.unsplash.com/photo-1517927033932-b3d18e61fb3a?auto=format&fit=crop&w=1800&q=82"
+            alt=""
+          />
+        </div>
+        <div class="hero-content">
+          <p class="eyebrow">A live guide for football fans</p>
+          <h1>Find the best football to watch today.</h1>
           <p class="hero-text">
-            Track pricing, billing terms, payment methods, notes, and verification status in one place.
-            This version is static, so the admin panel saves to your browser with JSON import/export.
+            Official channels, trusted creators, highlights, analysis, documentaries and fast routes for following
+            World Cup 2026 without wasting time searching.
           </p>
-          <div class="hero-actions">
-            <a class="button button-primary" href="#sites">View dashboard</a>
-            <a class="button button-secondary" href="#admin">Open admin</a>
+          <form class="hero-search" id="hero-search" role="search">
+            <label class="sr-only" for="global-search">Search channels and topics</label>
+            <input
+              id="global-search"
+              type="search"
+              placeholder="Search Brazil, LaLiga, documentaries, analysis..."
+              autocomplete="off"
+            />
+            <button type="submit">Search</button>
+          </form>
+          <div class="hero-actions" aria-label="Shortcuts">
+            <a href="#copa">World Cup 2026 guide</a>
+            <a href="#canais">Explore channels</a>
+            <a href="#sugerir">Suggest a channel</a>
           </div>
         </div>
-
-        <section class="summary-grid" aria-label="Summary">
-          <article class="summary-card">
-            <span class="summary-label">Tracked sites</span>
-            <strong id="summary-site-count">0</strong>
-          </article>
-          <article class="summary-card">
-            <span class="summary-label">Verified</span>
-            <strong id="summary-verified-count">0</strong>
-          </article>
-          <article class="summary-card">
-            <span class="summary-label">Needs review</span>
-            <strong id="summary-review-count">0</strong>
-          </article>
-          <article class="summary-card">
-            <span class="summary-label">Storage</span>
-            <strong>Browser local</strong>
-          </article>
-        </section>
-      </header>
-
-      <main class="layout">
-        <section class="panel" id="sites">
-          <div class="panel-head">
-            <div>
-              <p class="section-label">Dashboard</p>
-              <h2>Site comparison</h2>
-            </div>
-            <label class="search-field">
-              <span class="sr-only">Search sites</span>
-              <input id="search-input" type="search" placeholder="Search by site, price, note, status, or payment method" />
-            </label>
-          </div>
-
-          <div class="table-wrap">
-            <table class="dashboard-table">
-              <thead>
-                <tr>
-                  <th>Site</th>
-                  <th>Status</th>
-                  <th>Primary join price</th>
-                  <th>Billing options</th>
-                  <th>Payment options</th>
-                  <th>Last checked</th>
-                  <th>Admin</th>
-                </tr>
-              </thead>
-              <tbody id="table-body"></tbody>
-            </table>
-          </div>
-
-          <div id="empty-state" class="empty-state" hidden>
-            No matching sites yet. Clear the search or add a new site from the admin panel.
-          </div>
-
-          <div id="site-cards" class="card-grid"></div>
-        </section>
-
-        <aside class="stack">
-          <section class="panel" id="admin">
-            <div class="panel-head">
-              <div>
-                <p class="section-label">Admin</p>
-                <h2>Add or update sites</h2>
-              </div>
-            </div>
-
-            <form id="site-form" class="admin-form">
-              <input id="site-id" type="hidden" />
-
-              <label>
-                <span>Site name</span>
-                <input id="site-name" type="text" placeholder="Nookies" required />
-              </label>
-
-              <label>
-                <span>Site URL</span>
-                <input id="site-url" type="url" placeholder="https://example.com" required />
-              </label>
-
-              <label>
-                <span>Status</span>
-                <select id="site-status">
-                  <option value="verified">Verified</option>
-                  <option value="inferred">Inferred</option>
-                  <option value="unverified">Unverified</option>
-                </select>
-              </label>
-
-              <label>
-                <span>Last checked</span>
-                <input id="site-last-checked" type="date" />
-              </label>
-
-              <label>
-                <span>Pricing plans</span>
-                <textarea
-                  id="site-pricing"
-                  rows="6"
-                  placeholder="One plan per line. Use: Label | Price | Billing | Renewal note&#10;Monthly | $29.95 | monthly | Renews monthly until canceled"
-                ></textarea>
-              </label>
-
-              <label>
-                <span>Payment methods</span>
-                <textarea
-                  id="site-payments"
-                  rows="4"
-                  placeholder="One method per line&#10;Credit card&#10;Crypto"
-                ></textarea>
-              </label>
-
-              <label>
-                <span>Join options / notes</span>
-                <textarea
-                  id="site-options"
-                  rows="5"
-                  placeholder="One item per line&#10;Network access included&#10;Trial offer available"
-                ></textarea>
-              </label>
-
-              <label>
-                <span>Source links</span>
-                <textarea
-                  id="site-sources"
-                  rows="5"
-                  placeholder="One source per line. Use: Label | URL&#10;Pricing page | https://example.com/pricing"
-                ></textarea>
-              </label>
-
-              <label>
-                <span>Admin note</span>
-                <textarea id="site-note" rows="4" placeholder="Anything important about this listing"></textarea>
-              </label>
-
-              <div class="form-actions">
-                <button class="button button-primary" type="submit">Save site</button>
-                <button class="button button-secondary" id="reset-form" type="button">Clear form</button>
-              </div>
-            </form>
-          </section>
-
-          <section class="panel">
-            <div class="panel-head">
-              <div>
-                <p class="section-label">Data tools</p>
-                <h2>Import and export</h2>
-              </div>
-            </div>
-
-            <div class="tool-grid">
-              <button class="button button-secondary" id="export-json" type="button">Export JSON</button>
-              <label class="button button-secondary file-button">
-                <span>Import JSON</span>
-                <input id="import-json" type="file" accept="application/json" />
-              </label>
-              <button class="button button-secondary" id="reset-seed" type="button">Reset to seeded list</button>
-            </div>
-
-            <p class="helper-text">
-              Tip: if you add a site here, it shows up in the dashboard immediately. Because this is a static page,
-              later changes are saved in this browser unless you export the JSON.
-            </p>
-          </section>
-
-          <section class="panel">
-            <div class="panel-head">
-              <div>
-                <p class="section-label">Seed notes</p>
-                <h2>What is already included</h2>
-              </div>
-            </div>
-
-            <ul class="info-list">
-              <li>Nookies and ShadySpa include pricing values pulled from current support or pricing pages surfaced in search results.</li>
-              <li>BreedMe includes feature and payment information, but exact pricing was not clearly published in the source I could verify.</li>
-              <li>GilfAF and MilfAf are included with placeholder review states because I could not verify exact live checkout pricing from a reliable public source.</li>
-              <li>Familaylust was normalized to FamilyLust because the public domain I could verify is <code>familylust.com</code>.</li>
-            </ul>
-          </section>
+        <aside class="match-card" aria-label="World Cup 2026 countdown">
+          <span class="live-dot">Copa 2026</span>
+          <strong id="countdown-days">10 dias</strong>
+          <p>The tournament begins on June 11, 2026, at Mexico City Stadium.</p>
+          <a href="#copa">See the prep plan</a>
         </aside>
-      </main>
-    </div>
+      </section>
 
-    <template id="card-template">
-      <article class="site-card">
-        <div class="site-card-head">
+      <section class="pulse-strip" aria-label="Guide indicators">
+        <article>
+          <strong>48</strong>
+          <span>teams in the World Cup</span>
+        </article>
+        <article>
+          <strong>3</strong>
+          <span>host countries</span>
+        </article>
+        <article>
+          <strong>100%</strong>
+          <span>focused on legal sources</span>
+        </article>
+        <article>
+          <strong>2 languages</strong>
+          <span>Portuguese and Spanish</span>
+        </article>
+      </section>
+
+      <section class="section-grid">
+        <div class="section-intro">
+          <p class="eyebrow">New experience</p>
+          <h2>From a simple list to a discovery engine.</h2>
+        </div>
+        <div class="feature-grid">
+          <article class="feature">
+            <span>01</span>
+            <h3>Intent-led curation</h3>
+            <p>Fans choose what they want to watch: live, highlights, analysis, documentaries, humor or World Cup 2026.</p>
+          </article>
+          <article class="feature">
+            <span>02</span>
+            <h3>Richer channel profiles</h3>
+            <p>Each recommendation explains language, country, content type, best use case and the official link.</p>
+          </article>
+          <article class="feature">
+            <span>03</span>
+            <h3>Editorial rhythm</h3>
+            <p>Today blocks, highlights and a newsletter create reasons to return, not just click once.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="content-band" id="canais">
+        <div class="band-head">
           <div>
-            <p class="site-domain"></p>
-            <h3 class="site-name"></h3>
+            <p class="eyebrow">Smart directory</p>
+            <h2>Recommended channels</h2>
           </div>
-          <span class="status-pill"></span>
-        </div>
-
-        <div class="meta-strip">
-          <div>
-            <span class="meta-label">Primary join price</span>
-            <strong class="primary-price"></strong>
-          </div>
-          <div>
-            <span class="meta-label">Last checked</span>
-            <strong class="last-checked"></strong>
+          <div class="filter-tools" aria-label="Channel filters">
+            <button class="filter-button is-active" type="button" data-filter="all">All</button>
+            <button class="filter-button" type="button" data-filter="live">Live</button>
+            <button class="filter-button" type="button" data-filter="highlights">Highlights</button>
+            <button class="filter-button" type="button" data-filter="analysis">Analysis</button>
+            <button class="filter-button" type="button" data-filter="documentaries">Docs</button>
+            <button class="filter-button" type="button" data-filter="humor">Humor</button>
           </div>
         </div>
 
-        <div class="detail-block">
-          <h4>Billing options</h4>
-          <ul class="pricing-list"></ul>
+        <div class="channel-grid" id="channel-grid">
+          <article class="channel-card" data-tags="brazil portuguese brasil português live ao vivo highlights resumos world cup copa broadcast transmissão">
+            <div class="channel-visual visual-caze">
+              <span>CazéTV</span>
+            </div>
+            <div class="channel-copy">
+              <p>Brazil · Live</p>
+              <h3>CazéTV</h3>
+              <span class="best-for">Best for live broadcasts, major events and fan energy.</span>
+              <a href="https://www.youtube.com/@CazeTV" target="_blank" rel="noopener">Open official channel</a>
+            </div>
+          </article>
+
+          <article class="channel-card" data-tags="spanish espanhol spain espanha highlights resumos laliga official oficial goals gols">
+            <div class="channel-visual visual-laliga">
+              <span>LaLiga</span>
+            </div>
+            <div class="channel-copy">
+              <p>Spain · Official</p>
+              <h3>LaLiga</h3>
+              <span class="best-for">Best for goals, behind-the-scenes clips and Spanish football highlights.</span>
+              <a href="https://www.youtube.com/@LaLiga" target="_blank" rel="noopener">Open official channel</a>
+            </div>
+          </article>
+
+          <article class="channel-card" data-tags="brazil portuguese brasil português documentaries documentários culture cultura fans torcida stories histórias peleja">
+            <div class="channel-visual visual-peleja">
+              <span>Peleja</span>
+            </div>
+            <div class="channel-copy">
+              <p>Brazil · Documentaries</p>
+              <h3>Peleja</h3>
+              <span class="best-for">Best for club stories, fan culture and the human side of football.</span>
+              <a href="https://www.youtube.com/@peleja" target="_blank" rel="noopener">Open official channel</a>
+            </div>
+          </article>
+
+          <article class="channel-card" data-tags="spanish espanhol analysis análise international mundo maldini tactics tática">
+            <div class="channel-visual visual-maldini">
+              <span>Mundo Maldini</span>
+            </div>
+            <div class="channel-copy">
+              <p>Spain · Analysis</p>
+              <h3>Mundo Maldini</h3>
+              <span class="best-for">Best for global football knowledge, scouting context and tactical depth.</span>
+              <a href="https://www.youtube.com/@MundoMaldini" target="_blank" rel="noopener">Open official channel</a>
+            </div>
+          </article>
+
+          <article class="channel-card" data-tags="brazil portuguese brasil português humor interviews entrevistas entertainment entretenimento desimpedidos">
+            <div class="channel-visual visual-desimpedidos">
+              <span>Desimpedidos</span>
+            </div>
+            <div class="channel-copy">
+              <p>Brazil · Entertainment</p>
+              <h3>Desimpedidos</h3>
+              <span class="best-for">Best for humor, challenges, interviews and lighter football content.</span>
+              <a href="https://www.youtube.com/@desimpedidos" target="_blank" rel="noopener">Open official channel</a>
+            </div>
+          </article>
+
+          <article class="channel-card" data-tags="world cup copa 2026 fifa official oficial international calendar calendário tickets ingressos">
+            <div class="channel-visual visual-copa">
+              <span>FIFA</span>
+            </div>
+            <div class="channel-copy">
+              <p>Global · Copa 2026</p>
+              <h3>FIFA</h3>
+              <span class="best-for">Best for official tournament videos, calendar context and global coverage.</span>
+              <a href="https://www.youtube.com/@fifa" target="_blank" rel="noopener">Open official channel</a>
+            </div>
+          </article>
         </div>
 
-        <div class="detail-block">
-          <h4>Payment methods</h4>
-          <ul class="payment-list"></ul>
+        <p class="empty-results" id="empty-results" hidden>No channels found. Try another search term or filter.</p>
+      </section>
+
+      <section class="world-cup" id="copa">
+        <div class="world-cup-copy">
+          <p class="eyebrow">World Cup 2026 sprint</p>
+          <h2>Turn the World Cup into a growth spike.</h2>
+          <p>
+            The opening match is on June 11, 2026 and the final is on July 19. The page should become a daily prep hub
+            with official links, channels by language, team guides and social-ready content ideas.
+          </p>
+          <a class="solid-link" href="#newsletter">Get the weekly plan</a>
         </div>
-
-        <div class="detail-block">
-          <h4>Join options and notes</h4>
-          <ul class="option-list"></ul>
+        <div class="timeline">
+          <article>
+            <span>Now</span>
+            <h3>Intent guides</h3>
+            <p>Where to find highlights, analysis, the best channels in Portuguese and Spanish, and coverage of favorite teams.</p>
+          </article>
+          <article>
+            <span>11 Jun</span>
+            <h3>Opening match</h3>
+            <p>Update the homepage with a “today at the World Cup” block, official links and recommendations by time slot.</p>
+          </article>
+          <article>
+            <span>19 Jul</span>
+            <h3>Final</h3>
+            <p>Convert traffic into newsletter subscribers, evergreen pages and post-tournament recommendations.</p>
+          </article>
         </div>
+      </section>
 
-        <div class="detail-block">
-          <h4>Sources</h4>
-          <ul class="source-list"></ul>
+      <section class="growth-board" id="crescer">
+        <div class="board-column">
+          <p class="eyebrow">SEO</p>
+          <h2>Pages that capture search demand.</h2>
+          <ul>
+            <li>Best football channels on YouTube</li>
+            <li>Channels for following World Cup 2026</li>
+            <li>Football channels in Portuguese</li>
+            <li>Tactical analysis channels in Spanish</li>
+          </ul>
         </div>
+        <div class="board-column">
+          <p class="eyebrow">Retention</p>
+          <h2>Reasons to come back.</h2>
+          <ul>
+            <li>Weekly email curation</li>
+            <li>Channel of the day</li>
+            <li>Most-clicked channel ranking</li>
+            <li>Form for suggesting channels</li>
+          </ul>
+        </div>
+        <div class="board-column">
+          <p class="eyebrow">Monetization</p>
+          <h2>Grow without breaking trust.</h2>
+          <ul>
+            <li>Clearly labeled sponsorships</li>
+            <li>Sponsored newsletter slots</li>
+            <li>Legal and relevant affiliate offers</li>
+            <li>Media kit for creators and brands</li>
+          </ul>
+        </div>
+      </section>
 
-        <p class="note-box"></p>
-      </article>
-    </template>
+      <section class="forms-row">
+        <form
+          class="signup-card"
+          id="newsletter"
+          action="/api/newsletter"
+          method="POST"
+        >
+          <p class="eyebrow">Newsletter</p>
+          <h2>The 5 best football picks of the week.</h2>
+          <p>Get a short curation of channels, videos and useful guides for watching better football content.</p>
+          <label class="sr-only" for="email">Email address</label>
+          <div class="inline-form">
+            <input id="email" name="email" type="email" placeholder="you@email.com" required />
+            <input name="source" type="hidden" value="Inspirando Futebol weekly picks" />
+            <input name="website" type="text" tabindex="-1" autocomplete="off" class="honeypot-field" aria-hidden="true" />
+            <button type="submit">Join</button>
+          </div>
+          <span class="form-note" id="newsletter-note">No spam. Just football curation.</span>
+        </form>
 
-    <script src="/assets/site.js"></script>
+        <form class="signup-card suggestion-card" id="sugerir">
+          <p class="eyebrow">Community</p>
+          <h2>Suggest a channel</h2>
+          <p>Use this as an entry point for discovering new creators and growing the site inventory.</p>
+          <label class="sr-only" for="channel-suggestion">Suggested channel</label>
+          <div class="inline-form">
+            <input id="channel-suggestion" type="text" placeholder="Channel name or link" required />
+            <button type="submit">Suggest</button>
+          </div>
+          <span class="form-note" id="suggestion-note">The team reviews suggestions before publishing.</span>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div>
+        <strong>Inspirando Futebol</strong>
+        <p>Independent curation of legal, official and useful football content.</p>
+      </div>
+      <nav aria-label="Footer">
+        <a href="/termos.html">Terms</a>
+        <a href="/privacidade.html">Privacy</a>
+        <a href="mailto:contato@inspirandofutebol.com">Contato</a>
+      </nav>
+    </footer>
+
+    <nav class="mobile-tabs" aria-label="Mobile shortcuts">
+      <a href="#hoje">Today</a>
+      <a href="#canais">Channels</a>
+      <a href="#copa">Copa</a>
+      <a href="#newsletter">Email</a>
+    </nav>
+
+    <script src="/assets/inspirando-futebol.js"></script>
   </body>
 </html>
