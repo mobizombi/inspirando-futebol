@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180" role="img" aria-label="Inspirando Futebol">
+  <rect width="180" height="180" rx="38" fill="#0b241b"/>
+  <path d="M28 116c25-48 68-70 124-62-25 48-68 70-124 62Z" fill="#d6ff3f"/>
+  <circle cx="90" cy="90" r="38" fill="#f5c451"/>
+  <path d="M90 52a38 38 0 0 1 35.5 24.8h-71A38 38 0 0 1 90 52Z" fill="#ffffff"/>
+  <path d="M58.5 111.5a38 38 0 0 0 63 0h-63Z" fill="#ffffff"/>
+  <text x="90" y="107" text-anchor="middle" fill="#0b241b" font-family="Arial, Helvetica, sans-serif" font-size="46" font-weight="900">IF</text>
+</svg>
